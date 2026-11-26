@@ -400,7 +400,7 @@ section h2 {
   }
 
   .summary-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .activity-filter {
@@ -431,6 +431,10 @@ section h2 {
 
   .header h1 {
     font-size: 30px;
+  }
+
+  .summary-grid {
+    grid-template-columns: 1fr;
   }
 
   .activity-form {
