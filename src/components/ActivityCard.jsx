@@ -17,8 +17,18 @@ function ActivityCard({ activity, onToggle, onEdit, onDelete }) {
           Edit
         </button>
 
-        <button onClick={() => onDelete(activity.id)}>
-          Hapus
+        <button
+        onClick={() => {
+            const confirmed = window.confirm(
+            'Apakah kamu yakin ingin menghapus kegiatan ini?',
+            )
+
+            if (confirmed) {
+            onDelete(activity.id)
+            }
+        }}
+        >
+        Hapus
         </button>
       </div>
     </div>
