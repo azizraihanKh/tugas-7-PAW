@@ -1,16 +1,52 @@
-# React + Vite
+# DailyFlow – Aplikasi Daftar Kegiatan Harian
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+DailyFlow adalah aplikasi web sederhana untuk membantu pengguna mencatat, mengelola, dan memantau kegiatan sehari-hari. Aplikasi ini dibuat menggunakan React dengan pendekatan Component-Based UI Development.
 
-Currently, two official plugins are available:
+## Fitur Utama
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Menambahkan kegiatan baru.
+- Mengedit informasi kegiatan.
+- Menghapus kegiatan dengan konfirmasi.
+- Mengubah status kegiatan menjadi selesai atau belum selesai.
+- Mencari kegiatan berdasarkan nama.
+- Memfilter kegiatan berdasarkan status.
+- Menampilkan ringkasan jumlah seluruh kegiatan, kegiatan selesai, dan kegiatan belum selesai.
 
-## React Compiler
+## Teknologi
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- JavaScript (JSX)
+- CSS
 
-## Expanding the ESLint configuration
+## Komponen React
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Aplikasi ini menggunakan beberapa komponen yang dipisahkan ke dalam file tersendiri:
+
+| Komponen | Fungsi |
+|---|---|
+| Navbar | Menampilkan navigasi aplikasi. |
+| Header | Menampilkan bagian pembuka aplikasi. |
+| SummaryCard | Menampilkan ringkasan kegiatan menggunakan props. |
+| ActivityCard | Menampilkan informasi dan aksi pada setiap kegiatan. |
+| ActivityForm | Menangani penambahan dan pengeditan kegiatan. |
+| ActivityFilter | Menangani pencarian dan filter kegiatan. |
+
+## Konsep React yang Diterapkan
+
+- **Components:** Membagi antarmuka menjadi komponen-komponen yang terpisah dan dapat digunakan kembali.
+- **Props:** Mengirimkan data dan fungsi dari komponen induk ke komponen anak.
+- **State:** Menggunakan `useState` untuk mengelola data kegiatan, pencarian, filter, dan kondisi form.
+- **Event Handling:** Menangani interaksi pengguna seperti klik tombol, pengisian form, dan perubahan status.
+- **Conditional Rendering:** Menampilkan form, pesan kosong, dan tampilan kegiatan berdasarkan kondisi tertentu.
+- **List Rendering:** Menggunakan `map()` dan `key` untuk menampilkan daftar kegiatan.
+
+## Identitas Pengembang
+
+- **Nama:** Raihan Khoirul Aziz
+- **NIM:** 1247050006
+- **Program Studi:** Teknik Informatika
+
+## Catatan
+
+Data kegiatan dikelola menggunakan React State dan belum disimpan ke database atau localStorage. Oleh karena itu, data akan kembali kosong ketika halaman dimuat ulang.
